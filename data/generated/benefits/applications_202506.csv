@@ -1,0 +1,126 @@
+application_id,applicant_id,application_date,state,county,zip_code,age,gender,family_size,has_children,children_under_5,annual_income,employment_status,has_disability,is_veteran,program,eligibility_status,denial_reason,processing_days,benefit_amount
+APP-202504-000000,APL-00000000,2025-04-27,NC,Wake,99263,75,M,2,False,0,17952.3,retired,False,False,TANF,denied,income_exceeds_limit,11,0.0
+APP-202412-000001,APL-00000001,2024-12-07,OH,Franklin,78349,19,F,3,True,0,17463.88,employed_part_time,False,False,WIC,approved,,18,800
+APP-202411-000002,APL-00000002,2024-11-29,MI,Wayne,16471,27,F,1,False,0,32130.37,employed_part_time,False,False,WIC,denied,income_exceeds_limit,39,0.0
+APP-202505-000003,APL-00000003,2025-05-12,NY,Kings,70464,27,M,4,True,0,15520.67,employed_part_time,False,True,Energy,approved,,30,800
+APP-202502-000004,APL-00000004,2025-02-10,TX,Harris,40832,25,F,1,False,0,15620.36,disabled,True,False,SNAP,approved,,38,198.83
+APP-202412-000005,APL-00000005,2024-12-26,IL,DuPage,87162,67,M,4,True,2,10098.66,student,True,False,TANF,approved,,23,800
+APP-202507-000006,APL-00000006,2025-07-12,TX,Harris,87113,21,M,2,False,0,38436.19,employed_part_time,False,False,Energy,denied,income_exceeds_limit,27,0.0
+APP-202503-000007,APL-00000007,2025-03-12,TX,Bexar,94843,18,F,2,False,0,25609.69,retired,False,False,SNAP,denied,income_exceeds_limit,28,0.0
+APP-202502-000008,APL-00000008,2025-02-05,PA,Philadelphia,45240,67,M,6,True,1,9740.25,disabled,True,False,WIC,denied,not_wic_eligible_demographic,42,0.0
+APP-202503-000009,APL-00000009,2025-03-28,CA,San Bernardino,28458,56,F,4,False,0,38528.92,retired,False,False,WIC,denied,not_wic_eligible_demographic,27,0.0
+APP-202504-000010,APL-00000010,2025-04-30,MI,Genesee,71928,62,M,2,True,0,12532.27,disabled,True,False,Energy,approved,,36,800
+APP-202507-000011,APL-00000011,2025-07-15,GA,Clayton,13063,23,M,2,True,0,8182.04,unemployed,False,True,TANF,approved,,41,489.04
+APP-202411-000012,APL-00000012,2024-11-29,FL,Miami-Dade,49678,20,F,4,False,0,0,unemployed,False,False,Medicaid,approved,,8,800
+APP-202505-000013,APL-00000013,2025-05-10,CA,San Bernardino,21824,38,M,4,True,2,7173.51,unemployed,False,False,TANF,approved,,45,800
+APP-202410-000014,APL-00000014,2024-10-09,GA,Cobb,33203,55,M,4,True,2,4154.24,student,False,False,Medicaid,approved,,13,800
+APP-202410-000015,APL-00000015,2024-10-11,MI,Kent,82555,44,M,2,False,0,4227.34,unemployed,False,False,Medicaid,approved,,25,800
+APP-202507-000016,APL-00000016,2025-07-14,PA,Montgomery,12367,46,F,2,True,0,18077.58,disabled,True,False,SNAP,approved,,6,523.05
+APP-202409-000017,APL-00000017,2024-09-01,OH,Franklin,33281,71,F,2,True,0,34985.2,employed_part_time,False,False,TANF,denied,income_exceeds_limit,35,0.0
+APP-202410-000018,APL-00000018,2024-10-22,NC,Durham,69326,40,M,1,False,0,0,retired,False,False,Energy,approved,,18,800
+APP-202409-000019,APL-00000019,2024-09-15,FL,Hillsborough,94080,24,F,1,False,0,38905.36,employed_full_time,True,False,WIC,denied,income_exceeds_limit,6,0.0
+APP-202409-000020,APL-00000020,2024-09-15,TX,Travis,15717,36,M,4,False,0,74048.29,employed_full_time,False,False,Energy,denied,income_exceeds_limit,26,0.0
+APP-202411-000021,APL-00000021,2024-11-24,GA,Fulton,10603,58,M,1,False,0,22394.34,retired,True,False,Housing,approved,,33,800
+APP-202412-000022,APL-00000022,2024-12-09,TX,Travis,64018,60,F,3,True,2,23568.44,employed_part_time,False,False,Medicaid,approved,,25,751.92
+APP-202410-000023,APL-00000023,2024-10-06,MI,Macomb,28514,43,M,2,False,0,6193.65,disabled,True,False,WIC,denied,not_wic_eligible_demographic,33,0.0
+APP-202411-000024,APL-00000024,2024-11-11,PA,Delaware,19007,21,M,1,False,0,7680.63,unemployed,False,False,Medicaid,approved,,32,800
+APP-202412-000025,APL-00000025,2024-12-29,NY,Queens,67071,50,M,2,False,0,28930.89,retired,False,False,Housing,approved,,5,800
+APP-202503-000026,APL-00000026,2025-03-07,GA,Gwinnett,60151,64,M,6,False,0,8220.61,unemployed,False,False,Housing,approved,,43,800
+APP-202412-000027,APL-00000027,2024-12-30,OH,Franklin,56194,56,F,2,True,1,3507.89,unemployed,False,False,TANF,approved,,8,800
+APP-202502-000028,APL-00000028,2025-02-02,OH,Franklin,50563,35,M,3,True,0,21948.15,disabled,True,False,SNAP,approved,,4,594.84
+APP-202507-000029,APL-00000029,2025-07-07,MI,Wayne,48657,27,M,6,True,2,12509.82,retired,True,False,SNAP,approved,,31,800
+APP-202507-000030,APL-00000030,2025-07-15,OH,Cuyahoga,10085,68,M,3,True,2,7282.44,unemployed,False,False,SNAP,approved,,8,800
+APP-202507-000031,APL-00000031,2025-07-07,FL,Broward,24548,51,F,4,True,0,18667.81,retired,False,False,SNAP,approved,,24,800
+APP-202411-000032,APL-00000032,2024-11-17,FL,Palm Beach,35069,75,F,2,False,0,7395.4,unemployed,False,False,TANF,denied,no_dependent_children,11,0.0
+APP-202503-000033,APL-00000033,2025-03-25,MI,Genesee,47728,23,F,3,False,0,8813.46,student,False,True,SNAP,approved,,42,800
+APP-202411-000034,APL-00000034,2024-11-18,PA,Philadelphia,47252,35,M,1,False,0,5532.56,unemployed,False,True,WIC,denied,not_wic_eligible_demographic,7,0.0
+APP-202409-000035,APL-00000035,2024-09-05,NC,Guilford,57077,75,M,5,False,0,5539.68,unemployed,False,False,Medicaid,approved,,25,800
+APP-202412-000036,APL-00000036,2024-12-02,IL,Kane,84867,38,M,2,True,0,43969.08,retired,False,False,TANF,denied,income_exceeds_limit,30,0.0
+APP-202505-000037,APL-00000037,2025-05-07,CA,Los Angeles,38548,62,F,2,True,0,20603.72,retired,False,False,Medicaid,approved,,45,800
+APP-202411-000038,APL-00000038,2024-11-07,MI,Macomb,92953,45,F,4,True,1,560.05,retired,False,False,SNAP,approved,,25,800
+APP-202408-000039,APL-00000039,2024-08-05,TX,Tarrant,18014,32,F,2,False,0,24350.1,employed_part_time,False,False,Housing,approved,,43,800
+APP-202411-000040,APL-00000040,2024-11-03,MI,Oakland,42018,29,F,2,True,0,9517.43,student,False,False,Energy,denied,verification_failed,3,0.0
+APP-202506-000041,APL-00000041,2025-06-22,NC,Durham,61456,54,F,1,False,0,7343.09,employed_part_time,False,False,TANF,denied,no_dependent_children,31,0.0
+APP-202411-000042,APL-00000042,2024-11-20,FL,Orange,84133,22,F,5,False,0,9536.96,retired,False,False,WIC,approved,,14,800
+APP-202409-000043,APL-00000043,2024-09-13,FL,Orange,11110,75,F,2,True,0,37662.52,employed_part_time,False,False,Medicaid,denied,income_exceeds_limit,12,0.0
+APP-202503-000044,APL-00000044,2025-03-22,IL,Lake,39576,58,M,2,False,0,41476.79,employed_full_time,False,False,Housing,approved,,38,262.35
+APP-202408-000045,APL-00000045,2024-08-03,FL,Broward,26317,48,M,3,True,2,15116.29,employed_part_time,True,False,WIC,denied,not_wic_eligible_demographic,36,0.0
+APP-202505-000046,APL-00000046,2025-05-20,GA,Fulton,20689,71,M,2,False,0,6293.72,disabled,True,False,WIC,denied,not_wic_eligible_demographic,40,0.0
+APP-202501-000047,APL-00000047,2025-01-07,MI,Kent,54521,73,M,3,True,2,14404.45,disabled,True,True,SNAP,approved,,18,800
+APP-202504-000048,APL-00000048,2025-04-02,NC,Durham,17001,27,F,3,True,2,46819.5,retired,False,False,Housing,denied,income_exceeds_limit,45,0.0
+APP-202409-000049,APL-00000049,2024-09-18,NC,Wake,26706,33,M,1,False,0,9321.41,employed_part_time,False,False,WIC,denied,not_wic_eligible_demographic,43,0.0
+APP-202411-000050,APL-00000050,2024-11-25,FL,Broward,57173,22,M,2,True,1,8637.74,student,False,False,SNAP,approved,,39,800
+APP-202506-000051,APL-00000051,2025-06-04,NY,New York,38707,68,M,1,False,0,10579.34,student,False,True,Energy,approved,,11,800
+APP-202410-000052,APL-00000052,2024-10-05,GA,DeKalb,53970,38,M,1,False,0,11688.39,student,False,False,TANF,denied,income_exceeds_limit,6,0.0
+APP-202502-000053,APL-00000053,2025-02-24,PA,Bucks,56643,26,M,2,False,0,40078.46,employed_part_time,False,False,TANF,denied,income_exceeds_limit,28,0.0
+APP-202505-000054,APL-00000054,2025-05-26,TX,Travis,49129,59,M,4,True,2,24326.97,employed_part_time,False,False,Energy,approved,,27,800
+APP-202506-000055,APL-00000055,2025-06-07,CA,San Diego,80937,64,M,1,False,0,44492.02,employed_full_time,False,False,Energy,denied,income_exceeds_limit,20,0.0
+APP-202409-000056,APL-00000056,2024-09-03,MI,Kent,83030,48,M,3,False,0,29674.52,employed_part_time,True,True,TANF,denied,income_exceeds_limit,26,0.0
+APP-202503-000057,APL-00000057,2025-03-01,OH,Summit,49740,24,M,3,False,0,37182.07,employed_full_time,False,False,Housing,approved,,40,463.99
+APP-202412-000058,APL-00000058,2024-12-24,PA,Montgomery,94832,66,F,5,True,0,5036.13,student,False,False,Housing,denied,verification_failed,41,0.0
+APP-202502-000059,APL-00000059,2025-02-08,FL,Hillsborough,63862,28,M,2,True,0,77185.72,employed_full_time,False,False,Medicaid,denied,income_exceeds_limit,45,0.0
+APP-202410-000060,APL-00000060,2024-10-09,IL,Kane,87872,71,F,3,True,2,3839.02,disabled,True,False,TANF,approved,,42,800
+APP-202409-000061,APL-00000061,2024-09-19,MI,Kent,83361,29,F,5,False,0,0,student,False,False,Housing,approved,,24,800
+APP-202411-000062,APL-00000062,2024-11-30,FL,Palm Beach,20313,48,F,3,True,0,20686.77,employed_part_time,False,True,Energy,approved,,26,800
+APP-202507-000063,APL-00000063,2025-07-08,NC,Forsyth,53361,46,F,6,True,1,20202.86,student,False,False,Energy,approved,,32,800
+APP-202502-000064,APL-00000064,2025-02-21,MI,Macomb,75901,71,M,2,True,1,2284.56,disabled,True,False,Energy,approved,,27,800
+APP-202409-000065,APL-00000065,2024-09-01,OH,Franklin,91045,38,M,1,False,0,6029.14,unemployed,False,False,SNAP,approved,,22,800
+APP-202504-000066,APL-00000066,2025-04-17,TX,Bexar,41395,32,M,2,False,0,8885.33,disabled,True,False,SNAP,approved,,3,800
+APP-202503-000067,APL-00000067,2025-03-20,PA,Allegheny,81363,31,M,2,True,1,56511.32,employed_full_time,False,False,Energy,denied,income_exceeds_limit,40,0.0
+APP-202411-000068,APL-00000068,2024-11-08,NY,Kings,39622,47,F,4,False,0,19331.24,employed_part_time,False,False,TANF,denied,no_dependent_children,9,0.0
+APP-202507-000069,APL-00000069,2025-07-14,CA,Los Angeles,68541,57,F,5,False,0,16676.76,employed_part_time,True,False,Housing,approved,,8,800
+APP-202505-000070,APL-00000070,2025-05-12,PA,Montgomery,98960,29,F,4,True,2,162.55,employed_part_time,False,False,Energy,approved,,34,800
+APP-202408-000071,APL-00000071,2024-08-24,TX,Tarrant,27308,28,M,3,True,1,12445.09,student,False,False,TANF,approved,,39,438.97
+APP-202503-000072,APL-00000072,2025-03-08,OH,Hamilton,80386,49,M,2,True,0,13319.85,student,False,False,Medicaid,approved,,7,800
+APP-202408-000073,APL-00000073,2024-08-12,IL,Lake,50525,74,M,1,False,0,0,employed_part_time,False,False,Energy,approved,,14,800
+APP-202501-000074,APL-00000074,2025-01-10,GA,Gwinnett,74798,24,M,3,True,2,10221.06,student,False,False,Energy,approved,,13,800
+APP-202408-000075,APL-00000075,2024-08-17,NY,New York,92728,32,F,2,True,1,3460.88,employed_part_time,False,True,Energy,approved,,34,800
+APP-202412-000076,APL-00000076,2024-12-04,IL,DuPage,39732,71,F,4,False,0,8837.75,student,False,False,TANF,denied,no_dependent_children,42,0.0
+APP-202411-000077,APL-00000077,2024-11-05,NC,Durham,39556,58,M,2,False,0,11559.22,student,False,False,Medicaid,approved,,11,800
+APP-202411-000078,APL-00000078,2024-11-24,OH,Summit,75252,23,M,2,True,0,13509.81,disabled,True,False,WIC,denied,not_wic_eligible_demographic,10,0.0
+APP-202504-000079,APL-00000079,2025-04-15,FL,Broward,82564,46,M,1,False,0,44087.12,employed_full_time,False,False,Energy,denied,income_exceeds_limit,17,0.0
+APP-202505-000080,APL-00000080,2025-05-12,NC,Wake,72714,67,F,3,False,0,47503.61,retired,False,False,TANF,denied,income_exceeds_limit,15,0.0
+APP-202501-000081,APL-00000081,2025-01-13,GA,Cobb,76631,28,M,6,False,0,4061.02,student,False,False,Medicaid,approved,,4,800
+APP-202506-000082,APL-00000082,2025-06-20,TX,Travis,56365,40,M,2,False,0,726.71,student,False,False,Medicaid,approved,,28,800
+APP-202408-000083,APL-00000083,2024-08-29,OH,Franklin,42065,61,M,2,True,1,13588.3,employed_part_time,False,False,Energy,approved,,7,800
+APP-202506-000084,APL-00000084,2025-06-27,TX,Travis,95616,22,F,3,True,0,34858.7,employed_part_time,False,False,Housing,approved,,38,800
+APP-202501-000085,APL-00000085,2025-01-12,FL,Miami-Dade,40046,67,M,4,True,2,46179.37,employed_full_time,False,False,TANF,denied,income_exceeds_limit,39,0.0
+APP-202503-000086,APL-00000086,2025-03-30,IL,Will,45083,23,F,4,True,1,116.45,unemployed,False,False,Housing,approved,,7,800
+APP-202409-000087,APL-00000087,2024-09-08,MI,Macomb,87454,42,F,1,False,0,4252.28,student,True,False,WIC,approved,,23,800
+APP-202503-000088,APL-00000088,2025-03-18,NC,Forsyth,95462,38,M,2,True,0,44514.12,employed_full_time,False,True,WIC,denied,income_exceeds_limit,34,0.0
+APP-202409-000089,APL-00000089,2024-09-18,FL,Miami-Dade,79727,30,M,5,True,2,41014.51,retired,False,False,TANF,denied,income_exceeds_limit,39,0.0
+APP-202506-000090,APL-00000090,2025-06-27,GA,DeKalb,95463,25,M,1,False,0,7778.42,retired,True,False,Medicaid,approved,,27,800
+APP-202507-000091,APL-00000091,2025-07-11,CA,Riverside,50470,45,F,3,True,0,8341.27,student,False,False,Energy,approved,,15,800
+APP-202409-000092,APL-00000092,2024-09-28,MI,Wayne,55757,72,F,2,True,1,20590.04,employed_part_time,False,False,Housing,approved,,34,800
+APP-202502-000093,APL-00000093,2025-02-09,PA,Montgomery,61857,63,F,2,False,0,56121.13,employed_full_time,True,False,TANF,denied,income_exceeds_limit,22,0.0
+APP-202501-000094,APL-00000094,2025-01-05,NC,Forsyth,43676,52,F,3,True,1,33257.47,employed_full_time,False,False,SNAP,denied,income_exceeds_limit,24,0.0
+APP-202408-000095,APL-00000095,2024-08-16,CA,Riverside,90800,31,F,3,True,0,13618.94,disabled,True,False,Housing,approved,,14,800
+APP-202503-000096,APL-00000096,2025-03-25,GA,Fulton,31169,23,M,3,True,1,29165.94,employed_part_time,False,True,Housing,approved,,36,800
+APP-202410-000097,APL-00000097,2024-10-21,GA,DeKalb,83346,69,F,2,False,0,5884.78,unemployed,False,False,WIC,denied,not_wic_eligible_demographic,39,0.0
+APP-202501-000098,APL-00000098,2025-01-18,MI,Kent,19567,40,F,3,True,1,10052.8,unemployed,False,False,Energy,approved,,22,800
+APP-202506-000099,APL-00000099,2025-06-09,TX,Tarrant,45342,65,M,4,True,2,0,unemployed,False,False,Medicaid,approved,,29,800
+APP-202412-000100,APL-00000100,2024-12-13,CA,San Bernardino,85447,74,M,1,False,0,25370.92,employed_full_time,True,False,Energy,approved,,45,163.88
+APP-202504-000101,APL-00000101,2025-04-29,NC,Durham,26919,37,M,1,False,0,31960.67,employed_full_time,False,False,TANF,denied,income_exceeds_limit,6,0.0
+APP-202507-000102,APL-00000102,2025-07-19,FL,Miami-Dade,58567,46,F,2,False,0,9629.66,disabled,True,False,TANF,denied,no_dependent_children,24,0.0
+APP-202503-000103,APL-00000103,2025-03-29,MI,Oakland,18400,26,M,1,False,0,7016.91,unemployed,False,False,Housing,approved,,12,800
+APP-202506-000104,APL-00000104,2025-06-08,NY,Suffolk,56692,18,M,4,False,0,51468.11,employed_full_time,False,False,TANF,denied,income_exceeds_limit,36,0.0
+APP-202507-000105,APL-00000105,2025-07-27,MI,Kent,85191,31,F,3,False,0,52464.3,employed_full_time,False,False,SNAP,denied,income_exceeds_limit,42,0.0
+APP-202411-000106,APL-00000106,2024-11-19,TX,Bexar,82185,71,F,1,False,0,5688.6,student,True,False,WIC,denied,not_wic_eligible_demographic,26,0.0
+APP-202408-000107,APL-00000107,2024-08-24,NY,Queens,69967,29,F,1,False,0,12381.7,student,False,True,Medicaid,approved,,21,800
+APP-202411-000108,APL-00000108,2024-11-01,PA,Bucks,13672,27,M,2,True,1,11597.66,disabled,True,False,WIC,denied,not_wic_eligible_demographic,5,0.0
+APP-202505-000109,APL-00000109,2025-05-09,IL,DuPage,73870,60,F,4,False,0,5032.91,employed_part_time,False,False,Energy,approved,,31,800
+APP-202412-000110,APL-00000110,2024-12-24,TX,Tarrant,31413,39,M,2,False,0,58920.85,employed_full_time,False,False,SNAP,denied,income_exceeds_limit,13,0.0
+APP-202505-000111,APL-00000111,2025-05-13,MI,Macomb,27495,52,F,1,False,0,8079.48,unemployed,False,False,Medicaid,approved,,36,800
+APP-202410-000112,APL-00000112,2024-10-17,MI,Oakland,38765,20,M,1,False,0,18588.19,retired,False,True,SNAP,denied,income_exceeds_limit,15,0.0
+APP-202412-000113,APL-00000113,2024-12-07,OH,Summit,72703,47,M,3,True,1,4360.58,unemployed,False,True,TANF,approved,,42,800
+APP-202506-000114,APL-00000114,2025-06-08,IL,Lake,73915,26,M,2,True,0,56507.07,employed_full_time,False,False,Housing,denied,income_exceeds_limit,13,0.0
+APP-202411-000115,APL-00000115,2024-11-28,CA,San Diego,12147,38,M,1,False,0,4336.13,unemployed,False,False,WIC,denied,not_wic_eligible_demographic,8,0.0
+APP-202503-000116,APL-00000116,2025-03-20,FL,Broward,81626,68,F,1,False,0,10137.63,unemployed,False,False,Housing,approved,,32,800
+APP-202409-000117,APL-00000117,2024-09-21,GA,DeKalb,16559,40,F,1,False,0,15296.58,disabled,True,False,Medicaid,approved,,27,318.15
+APP-202501-000118,APL-00000118,2025-01-31,NC,Wake,86668,63,M,4,True,0,0,unemployed,False,False,SNAP,approved,,24,800
+APP-202502-000119,APL-00000119,2025-02-13,OH,Montgomery,23071,40,M,5,True,2,19158.74,employed_part_time,False,False,SNAP,approved,,11,800
+APP-202409-000120,APL-00000120,2024-09-12,TX,Harris,19690,25,M,1,False,0,8783.04,unemployed,False,False,SNAP,approved,,32,768.6
+APP-202408-000121,APL-00000121,2024-08-25,GA,Cobb,88404,66,M,3,True,2,11304.72,disabled,True,False,Energy,approved,,23,800
+APP-202409-000122,APL-00000122,2024-09-25,GA,Fulton,29615,28,M,5,False,0,7899.67,student,False,False,Housing,approved,,12,800
+APP-202409-000123,APL-00000123,2024-09-26,OH,Franklin,35624,51,F,3,True,0,27052.09,employed_part_time,False,True,WIC,denied,not_wic_eligible_demographic,15,0.0
+APP-202412-000124,APL-00000124,2024-12-26,PA,Montgomery,99537,46,F,2,True,1,44461.34,employed_full_time,False,False,WIC,denied,income_exceeds_limit,27,0.0

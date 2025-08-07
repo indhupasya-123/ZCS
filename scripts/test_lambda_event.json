@@ -1,0 +1,28 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-gov-west-1",
+      "eventTime": "2025-07-31T20:00:00.000Z",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "tf-s3-lambda-20250731184454988400000001",
+        "bucket": {
+          "name": "odoss-dev-data-ingestion",
+          "ownerIdentity": {
+            "principalId": "A3LKJHGF56789"
+          },
+          "arn": "arn:aws-us-gov:s3:::odoss-dev-data-ingestion"
+        },
+        "object": {
+          "key": "raw/applications_complete.csv",
+          "size": 207237,
+          "eTag": "d41d8cd98f00b204e9800998ecf8427e",
+          "versionId": "096fKKXTRTtl3on89fVO.nVj1A3JHGFDs"
+        }
+      }
+    }
+  ]
+}

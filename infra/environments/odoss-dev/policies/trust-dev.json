@@ -1,0 +1,13 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws-us-gov:iam::421777010850:user/ravi.mudumby@tscti.com"
+      },
+      "Action": "sts:AssumeRole"
+    }
+  ]
+}
+
